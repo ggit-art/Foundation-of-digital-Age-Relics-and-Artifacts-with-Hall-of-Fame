@@ -1,0 +1,122 @@
+FINAL GENESIS OF WWWEB
+
+GENESIS CRYPTOGRAPHIC IDENTITY & CROSS-VERIFICATION CERTIFICATE
+
+Certificate ID: WWWEB-GENESIS-CERT-2026-000001
+Version: 1.0.1
+Date: 3 December 2026
+Status: PREPARED — PENDING CIDv1 COMPUTATION, OWNER SIGNATURE AND INDEPENDENT VERIFICATION
+
+1. Creator and Originator
+
+Creator / Originator: G. Dzubinsky Snr
+Organization: Sovereign Architect Studio™
+Founding work: Final Genesis of WWWEB
+Jurisdiction declared: Tallinn, Estonia — European Union
+Historical publication: GitHub publication and records reported completed by the creator.
+
+2. WWWEB 0 — Genesis Identity A
+
+SHA-256
+"8a2fc6515465b12dc73e74cc1e0331b0db4d59a9f6e6b763927a656b5a3631f6"
+
+SHA-512
+"de560d0b54d4cff681be1a2115cb44390b854fa42a5c7e838d802f944b1c3e87c82f326c003212c1ab6eb0c160c693f2d292d20540061c0349e1a90969daed72"
+
+SHA3-512
+"8c336102e46d568be8c23238c30638918496c9956d682bae145bc47f800bc6103d56d478c2fe5e7a270a82d3a53d407a57f34294a8dfc2a01022d9cf86e79ea7"
+
+BLAKE2b-512
+"df8b9c5cbaab6b0efbc8688714f8e5d6c348815e0654bdd0b1977834ef38c64829c368330e77bbae225d68696887a186c64308ae3be6c195951f697f48679950"
+
+CIDv1: PENDING — calculate from exact original WWWEB 0 input bytes.
+Codec: To be recorded.
+Multihash: To be recorded.
+
+3. Date 0 — Genesis Identity B
+
+SHA-256
+"92e8d10d4dac2ec95f172aeea1257c171058c363c57cb99799f703dfc8f49a4d"
+
+SHA-512
+"acd5ee7ed2562dab9cf0bb998da267ab47623c8209a6d94a5bffe60b1dfcc45125c6b1e742f3eeb3abe3e0bc6c1db4a58d0cb4c3c8c1967faca76d38a8fc346d"
+
+SHA3-512
+"f8207d38a010be02eb9b32488f3cbbdae9f070be1c913a160e846e4711218b1dbf360adf51882fd4edc2d4dfaf6468b77cf9a2710fbdfd702742ef5f910758b3"
+
+BLAKE2b-512
+"8d1882c0a68ddbecad89aa9adc4b3ba6ad1139708f9539f8fb2bb76e6b42f7fc005be364d1f0858ca01332875d6d8087e0381976497935f6ef8a56f07b7b2522"
+
+CIDv1: PENDING — calculate from exact original Date 0 input bytes.
+Codec: To be recorded.
+Multihash: To be recorded.
+
+4. Shared Genesis Manifest
+
+A separate canonical manifest will bind the two identities together.
+
+Manifest CIDv1: PENDING
+Manifest SHA-256: PENDING
+Manifest SHA-512: PENDING
+Manifest SHA3-512: PENDING
+Manifest BLAKE2b-512: PENDING
+Owner signature: PENDING
+
+The manifest must contain the exact original identities, their CIDv1 references, the cross-reference relationship, algorithm identifiers, codec details and verification instructions.
+
+5. Genesis Relationship
+
+WWWEB 0 ↔ Date 0
+
+- WWWEB 0: controlling genesis identity.
+- Date 0: corresponding temporal genesis reference.
+- Both retain independent cryptographic identities.
+- Both are mutually referenced through the shared genesis manifest.
+- Independent verification must not depend on the creator's continued availability.
+
+6. CIDv1 and IPFS Publication
+
+CIDv1 identifies content through a versioned, content-addressed identifier.
+
+The certificate distinguishes:
+
+1. CIDv1 calculated locally.
+2. CIDv1 independently verified against original bytes.
+3. CIDv1 successfully uploaded to IPFS.
+4. CIDv1 pinned and retrievable.
+
+No upload, pinning or persistence claim is made until independently confirmed.
+
+7. Authorship and Rights Reservation
+
+© G. Dzubinsky Snr. All rights reserved, subject to applicable law.EU jurisdiction, Berne Convention,Tallinn 2026
+
+Copyright is asserted over qualifying original expression in the certificate, specification, documentation and associated creative materials.
+
+Applicable reproduction, distribution, adaptation and text-and-data-mining rights are reserved to the extent permitted by Estonian and EU law, subject to statutory exceptions and limitations.
+
+Mathematical principles, algorithms and facts are not claimed as exclusive copyright property.
+
+8. Owner Declaration
+
+I, G. Dzubinsky Snr, declare this certificate as the proposed formal record of the WWWEB 0 and Date 0 genesis architecture and its associated cryptographic references.
+
+Creator: G. Dzubinsky Snr
+Owner signature: PENDING
+Signing wallet: PENDING CONFIRMATION
+Signature verification: PENDING
+GitHub publication reference: PENDING INDEPENDENT RETRIEVAL
+
+9. Founding Principle
+
+Two independent genesis identities.
+
+One cross-verifiable genesis.
+
+Mathematical verification independent of institutional trust.
+
+WWWEB 0 ↔ Date 0
+
+Protocol is nothing. Lineage is everything.
+
+END OF CERTIFICATE
